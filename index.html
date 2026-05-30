@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EcoAgro Quiz Master</title>
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600&family=Quicksand:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="background-animation">
+        <div class="item">🌱</div><div class="item">🚜</div><div class="item">🍃</div>
+        <div class="item">☀️</div><div class="item">🐄</div><div class="item">🌻</div>
+        <div class="item">💧</div><div class="item">🍎</div><div class="item">🌿</div>
+        <div class="item">🌍</div>
+    </div>
+
+    <div class="main-container">
+        <header>
+            <div class="logo">🌿✨</div>
+            <h1>EcoAgro <span>Master</span></h1>
+            <p>O desafio da agricultura sustentável</p>
+            
+            <div class="progress-container">
+                <div class="progress-bar" id="progress-bar"></div>
+            </div>
+        </header>
+
+        <form id="quiz-form">
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1523348837708-15d4a09cfac2?auto=format&fit=crop&w=600&q=80" alt="Plantação">
+                <h3>1. Qual técnica preserva o solo ao não revirar a terra antes do plantio?</h3>
+                <div class="options">
+                    <label><input type="radio" name="q1" value="correto"> Plantio Direto</label>
+                    <label><input type="radio" name="q1" value="errado"> Aração Intensiva</label>
+                    <label><input type="radio" name="q1" value="errado"> Queimada Controlada</label>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1595841696677-6489ff3f8cd1?auto=format&fit=crop&w=600&q=80" alt="Água">
+                <h3>2. O gotejamento é um sistema que visa economizar qual recurso?</h3>
+                <div class="options">
+                    <label><input type="radio" name="q2" value="errado"> Solo</label>
+                    <label><input type="radio" name="q2" value="correto"> Água</label>
+                    <label><input type="radio" name="q2" value="errado"> Sementes</label>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1558449028-b53a39d100fc?auto=format&fit=crop&w=600&q=80" alt="Painel Solar">
+                <h3>3. Qual energia limpa é usada para bombear água e cercas elétricas no campo?</h3>
+                <div class="options">
+                    <label><input type="radio" name="q3" value="errado"> Carvão</label>
+                    <label><input type="radio" name="q3" value="correto"> Solar</label>
+                    <label><input type="radio" name="q3" value="errado"> Diesel</label>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1464226184884-fa280b87c399?auto=format&fit=crop&w=600&q=80" alt="Rotação">
+                <h3>4. Alternar diferentes plantas na mesma área para nutrir o solo chama-se:</h3>
+                <div class="options">
+                    <label><input type="radio" name="q4" value="errado"> Monocultura</label>
+                    <label><input type="radio" name="q4" value="correto"> Rotação de Culturas</label>
+                    <label><input type="radio" name="q4" value="errado"> Urbanização</label>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1592982537447-7440770cbfc9?auto=format&fit=crop&w=600&q=80" alt="Adubo">
+                <h3>5. O adubo orgânico é feito geralmente a partir de:</h3>
+                <div class="options">
+                    <label><input type="radio" name="q5" value="correto"> Restos de alimentos e esterco</label>
+                    <label><input type="radio" name="q5" value="errado"> Plásticos reciclados</label>
+                    <label><input type="radio" name="q5" value="errado"> Produtos químicos sintéticos</label>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1589923188900-85dae523342b?auto=format&fit=crop&w=600&q=80" alt="Inseto">
+                <h3>6. O controle biológico usa o quê para combater pragas?</h3>
+                <div class="options">
+                    <label><input type="radio" name="q6" value="errado"> Venenos fortes</label>
+                    <label><input type="radio" name="q6" value="correto"> Predadores naturais (ex: joaninhas)</label>
+                    <label><input type="radio" name="q6" value="errado"> Radiação</label>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1500937386664-56d1dfef3854?auto=format&fit=crop&w=600&q=80" alt="Drone">
+                <h3>7. Como drones ajudam na sustentabilidade?</h3>
+                <div class="options">
+                    <label><input type="radio" name="q7" value="correto"> Mapeando áreas que precisam de menos recursos</label>
+                    <label><input type="radio" name="q7" value="errado"> Espantando pássaros</label>
+                    <label><input type="radio" name="q7" value="errado"> Transportando gado</label>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1530595467537-0b5996c41f2d?auto=format&fit=crop&w=600&q=80" alt="Abelha">
+                <h3>8. Por que as abelhas são vitais para o agronegócio?</h3>
+                <div class="options">
+                    <label><input type="radio" name="q8" value="errado"> Elas produzem veneno</label>
+                    <label><input type="radio" name="q8" value="correto"> Realizam a polinização das plantas</label>
+                    <label><input type="radio" name="q8" value="errado"> Elas limpam as folhas</label>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1444858291040-58f756a3bdd6?auto=format&fit=crop&w=600&q=80" alt="Agrofloresta">
+                <h3>9. O que é um sistema agroflorestal?</h3>
+                <div class="options">
+                    <label><input type="radio" name="q9" value="correto"> Plantação misturada com árvores nativas</label>
+                    <label><input type="radio" name="q9" value="errado"> Desmatar florestas para plantar soja</label>
+                    <label><input type="radio" name="q9" value="errado"> Plantações feitas em prédios</label>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1516253593875-bd7ba052fbc5?auto=format&fit=crop&w=600&q=80" alt="Selo">
+                <h3>10. O que indica que um produto respeita critérios ambientais rigorosos?</h3>
+                <div class="options">
+                    <label><input type="radio" name="q10" value="errado"> O preço alto</label>
+                    <label><input type="radio" name="q10" value="errado"> A cor da embalagem</label>
+                    <label><input type="radio" name="q10" value="correto"> Selos de Certificação Sustentável</label>
+                </div>
+            </div>
+
+            <button type="submit" id="submit-btn">Finalizar e Colher Resultados 🌽</button>
+        </form>
+
+        <div id="result-area" class="result-box hidden">
+            <h2 id="result-title"></h2>
+            <p id="result-text"></p>
+            <button onclick="location.reload()">Tentar Novamente 🔄</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
